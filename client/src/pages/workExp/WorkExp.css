@@ -1,0 +1,119 @@
+/* ===== WORK EXPERIENCE SECTION ===== */
+
+.work {
+  background-color: #1387812a;
+  margin-left: 140px;
+}
+
+.work-exp {
+  padding: 60px 0;
+}
+
+.work-exp h2 {
+  font-weight: bold;
+  color: #1e1e2c;
+}
+
+.work-exp hr {
+  color: #138781;
+  width: 400px;
+  margin: 10px auto;
+}
+
+/* ===== TIMELINE LAYOUT ===== */
+
+.work-timeline {
+  margin-top: 40px;
+}
+
+.work-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+/* Icon circle */
+.work-icon {
+  min-width: 50px;
+  height: 50px;
+  background-color: #1e1e2c;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+/* Content card */
+.work-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.work-year {
+  display: inline-block;
+  font-weight: bold;
+  color: #138781;
+  margin-bottom: 5px;
+}
+
+.work-content h3 {
+  margin: 5px 0;
+  color: #138781;
+}
+
+.work-content h4 {
+  margin: 0;
+  color: #1e1e2c;
+  font-weight: 500;
+}
+
+.work-content p {
+  margin-top: 10px;
+  color: #444;
+}
+
+/* ===== DARK MODE ===== */
+
+#dark .work {
+  background-color: #643a6b;
+}
+
+#dark .work-exp h2 {
+  color: white;
+}
+
+#dark .work-content {
+  background-color: #1e1e2c;
+  color: #ffffff;
+}
+
+#dark .work-content p {
+  color: #dddddd;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+  .work {
+    margin: 0;
+    padding: 0;
+    margin-top: 50px;
+  }
+
+  .work-exp hr {
+    width: 280px;
+  }
+
+  .work-item {
+    flex-direction: column;
+  }
+
+  .work-icon {
+    margin-bottom: 15px;
+  }
+}

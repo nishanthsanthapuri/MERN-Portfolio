@@ -1,0 +1,114 @@
+/* ===== EDUCATION SECTION ===== */
+
+.education {
+  padding: 100px 0;
+  margin: 50px 0;
+  margin-left: 120px;
+  background-color: rgba(128, 128, 128, 0.101);
+}
+
+.education h2 {
+  font-weight: bold;
+  color: #138781;
+}
+
+.education hr {
+  color: #138781;
+  width: 400px;
+  margin: 10px auto;
+}
+
+/* ===== TIMELINE LAYOUT ===== */
+
+.education-timeline {
+  position: relative;
+  margin-top: 40px;
+}
+
+.education-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* Icon circle */
+.education-icon {
+  min-width: 50px;
+  height: 50px;
+  background-color: #138781;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+/* Content card */
+.education-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.education-year {
+  display: inline-block;
+  font-weight: bold;
+  color: #138781;
+  margin-bottom: 5px;
+}
+
+.education-content h3 {
+  margin: 5px 0;
+  color: #138781;
+}
+
+.education-content h4 {
+  margin: 0;
+  color: #1e1e2c;
+  font-weight: 500;
+}
+
+/* ===== DARK MODE ===== */
+
+#dark .education {
+  background-color: rgba(255, 255, 255, 0.095);
+}
+
+#dark .education-content {
+  background-color: #1e1e2c;
+  color: #ffffff;
+}
+
+#dark .education-content h4 {
+  color: #dddddd;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+  .education {
+    margin: 0;
+    padding: 30px 10px;
+  }
+
+  .education h2 {
+    padding-top: 20px;
+  }
+
+  .education hr {
+    width: 280px;
+    margin-bottom: 10px;
+  }
+
+  .education-item {
+    flex-direction: column;
+  }
+
+  .education-icon {
+    margin-bottom: 15px;
+  }
+}

@@ -1,0 +1,138 @@
+/* ===== PROJECT SECTION ===== */
+
+.project {
+  margin: 50px 0;
+  margin-left: 140px;
+}
+
+.project h2 {
+  font-weight: bold;
+  color: #138781;
+}
+
+.project hr {
+  color: #138781;
+  width: 400px;
+  margin: 10px auto;
+}
+
+/* ===== CARD GRID ===== */
+
+#ads {
+  margin: 30px 0;
+}
+
+/* Badge on image */
+#ads .card-notify-badge {
+  position: absolute;
+  left: -10px;
+  top: -20px;
+  background: #f29f67;
+  text-align: center;
+  border-radius: 30px;
+  color: black;
+  padding: 5px 10px;
+  font-size: 14px;
+  z-index: 1;
+}
+
+/* Card image */
+.project .card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.project .card img {
+  height: 150px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Tech badges */
+.card-detail-badge {
+  background-color: #e0b50f;
+  border-radius: 30px;
+  color: black;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+.card-image-overly {
+  font-size: 16px;
+}
+
+.card-image-overly span {
+  display: inline-block;
+  margin: 4px;
+}
+
+/* Hover effect */
+.project .card:hover {
+  background-color: white;
+  box-shadow: 12px 15px 20px rgba(46, 61, 73, 0.15);
+  transform: translateY(-6px);
+}
+
+/* ===== BUTTON ===== */
+
+.ad-btn {
+  text-transform: uppercase;
+  width: 150px;
+  height: 40px;
+  display: block;
+  text-align: center;
+  background-color: #138781;
+  color: white;
+  border-radius: 80px;
+  font-size: 16px;
+  line-height: 35px;
+  text-decoration: none;
+  margin: 20px auto;
+  border: 2px solid transparent;
+  transition: all 0.4s ease;
+}
+
+.ad-btn:hover {
+  background-color: transparent;
+  color: #138781;
+  border: 2px solid #138781;
+  box-shadow: 12px 15px 20px rgba(46, 61, 73, 0.15);
+}
+
+/* ===== DARK MODE ===== */
+
+#dark .project {
+  background-color: transparent;
+}
+
+#dark .project h2 {
+  color: #5ddcff;
+}
+
+#dark .card {
+  background-color: #1e1e2c;
+  color: white;
+}
+
+#dark .card-detail-badge {
+  color: black;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+  .project {
+    margin: 0;
+    padding: 0;
+    margin-top: 50px;
+  }
+
+  .project hr {
+    width: 280px;
+  }
+
+  .project .card {
+    margin-top: 30px;
+  }
+}
